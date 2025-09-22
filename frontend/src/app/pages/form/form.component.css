@@ -1,0 +1,78 @@
+form {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 32px 24px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+form h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #2d3748;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+form > div,
+fieldset > div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+label {
+  margin-bottom: 6px;
+  color: #4a5568;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+input,
+select {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f7fafc;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: #3182ce;
+  outline: none;
+  background: #fff;
+}
+
+fieldset {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 18px 12px 12px 12px;
+  margin-bottom: 20px;
+  background: #f1f5f9;
+}
+
+legend {
+  font-weight: 600;
+  color: #2b6cb0;
+  padding: 0 8px;
+  font-size: 1.1rem;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  height: 1.2em;
+}
+
+input[type="text"], input[type="date"], input[type="number"], input[type="datetime-local"] {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input::placeholder {
+  color: #a0aec0;
+  font-style: italic;
+}

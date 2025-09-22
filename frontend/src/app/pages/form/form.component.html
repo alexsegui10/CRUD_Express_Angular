@@ -1,0 +1,64 @@
+<form [formGroup]="form" (ngSubmit)="submit()" class="abstract-form">
+  <h2>Crear Evento</h2>
+
+  <div>
+    <label for="title">Título</label>
+    <input id="title" type="text" formControlName="title">
+  </div>
+
+  <div>
+    <label for="artist">Artista</label>
+    <input id="artist" type="text" formControlName="artist">
+  </div>
+
+  <div>
+    <label for="date">Fecha</label>
+    <input id="date" type="date" formControlName="date">
+  </div>
+
+  <div>
+    <label for="time">Hora</label>
+    <input id="time" type="time" formControlName="time">
+  </div>
+
+  <fieldset>
+    <legend>Venue</legend>
+
+    <div>
+      <label for="venueName">Nombre</label>
+      <input id="venueName" type="text" formControlName="venueName">
+    </div>
+
+    <div>
+      <label for="venueCity">Ciudad</label>
+      <input id="venueCity" type="text" formControlName="venueCity">
+    </div>
+
+    <div>
+      <label for="venueAddress">Dirección</label>
+      <input id="venueAddress" type="text" formControlName="venueAddress">
+    </div>
+  </fieldset>
+
+  <div>
+    <label for="price">Precio</label>
+    <input id="price" type="number" formControlName="price">
+  </div>
+
+  <div>
+    <label for="capacity">Capacidad</label>
+    <input id="capacity" type="number" formControlName="capacity">
+  </div>
+
+  <div>
+    <label for="available">Disponibles</label>
+    <input id="available" type="number" formControlName="available">
+  </div>
+
+  <div>
+    <label for="tags">Tags</label>
+    <input id="tags" type="text" placeholder="Separados por coma" formControlName="tags">
+  </div>
+
+  <button type="submit">Guardar Concierto</button>
+</form>

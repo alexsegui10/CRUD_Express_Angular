@@ -1,0 +1,35 @@
+<div class="card">
+  <div class="toolbar">
+    <!-- Evitamos $any(...) y usamos una ref local -->
+    <input #qbox placeholder="Buscar..." (input)="onSearch(qbox.value)" />
+    <a class="btn btn-primary" routerLink="/form">Nuevo</a>
+  </div>
+
+  <table *ngIf="items?.length; else empty">
+    <thead>
+      <tr>
+        <th>Título</th><th>Artista</th><th>Fecha</th><th>Ciudad</th><th>Precio</th>
+        <th style="width:140px"></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let c of items">
+        <td>{{ c?.title }}</td>
+        <td>{{ c?.artist }}</td>
+        <td>{{ c?.date }} {{ c?.time || '' }}</td>
+        <td>{{ c?.venue?.city }}</td>
+        <td>{{ c?.price | currency:'EUR' }}</td>
+        <td style="display:flex; gap:8px; justify-content:flex-end;">
+          <a class="btn btn-primary" [routerLink]="['/form', c?.slug]">Editar</a>
+          <button class="btn btn-danger" (click)="remove(c?.slug)">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ng-template #empty>
+    <p style="margin: 12px 0;">No hay conciertos.</p>
+  </ng-template>
+
+  <div style="margin-top:10px;">Total: {{ total }} conciertos</div>
+</div>

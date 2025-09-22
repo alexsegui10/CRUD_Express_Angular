@@ -1,0 +1,10 @@
+{
+  "name": "tixmonorepo",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c green,cyan \"npm:dev:server --prefix backend\" \"npm:start --prefix frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
